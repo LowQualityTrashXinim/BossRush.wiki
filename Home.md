@@ -6,3 +6,13 @@ This is mainly for documentation, for the best mod experience, please leave this
 ***
 
 Welcome to the mod wiki, this wiki will go through every aspect in the mod and will go into technical detail of it
+
+Card item : https://github.com/LowQualityTrashXinim/BossRush/wiki/Card-and-inner-working
+
+Synergy item : W.I.P
+
+Perk :
+
+Weapon Enchantment : 
+
+Artifact : 
