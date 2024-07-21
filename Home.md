@@ -1,8 +1,7 @@
-## **PLEASE READ**
 
-This is mainly for documentation, for the best mod experience, please leave this wiki otherwise if you are looking to join the team, this wiki will give you a good run down of how the mod operate and how the mod work
-
-# Roguelike : Terraria Wiki
+## Roguelike : Terraria Wiki
 ***
 
 Welcome to the mod wiki
+
+This is mainly for documentation, for the best mod experience, please leave this wiki otherwise if you are looking to join the team, this wiki will give you a good run down of how the mod operate and how the mod work
